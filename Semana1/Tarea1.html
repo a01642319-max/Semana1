@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- este meta es para que la pagina se adapte a distintos dipositivos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memorizar- El juego definitivo</title>
+<!-- escribi link y elegi el css -->
+ <!-- usando rel le indicamos que usamos una hoja de estilos y
+  el href para nuestra carpeta de estilos css -->
+    <link rel="stylesheet" href="ccs/styles.css">
+</head>
+
+
+<body>
+<div class="container">
+    <!-- Todo esto es un contenedor que tiene la
+     info del juego -->
+    <h1 class="title">Memorizar</h1>
+    <!-- id= elemnto para java///////class=estilos -->
+    <div id="game-info" class="game-info hidden">
+        <!-- PRO TIP CHAT: puedes seleccionar y ctrl+D se seleccionan
+         todos presionas flechas y se editan al mismo tiempo -->
+        <span id="moves"  class="Moves">Movimiento: 0</span >
+        <span id="timer"  class="timer">tiempo: 0s</span>
+        <span id="score"  class="score">Puntuacion: 0</span>
+    </div>
+        <button id="start-stop-btn" class="start-stop-btn"> Iniciar Juego</button>
+        <div id="game-board" class="game-board"> </div>
+</div>
+
+    <!-- es para vncular el javascript de mi carpeta -->
+    <script src="js/app.js"></script>
+</body>
+</html>

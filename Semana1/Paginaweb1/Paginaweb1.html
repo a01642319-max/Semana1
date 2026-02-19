@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pagina Web 1 Presentacion y Avances</title>
+
+    <link rel="stylesheet" href="Pagineweb1.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    </head>
+
+<body>
+
+   <!-- Pagina Principal Post inicio sesion -->
+<div id="PaginaPrincipal" class="PaginaPrincipal hidden">
+    <h2>Bienvenido Usuario</h2>
+
+    <div class="Memorama" id="Memorama">
+        <p>Este fue mi primer intento construyendo un juego de memorama desde cero usando HTML, CSS y JavaScript. El objetivo principal era entender la lógica básica del funcionamiento: cómo generar las cartas, cómo voltearlas al hacer clic y cómo comparar si dos cartas coinciden. No me enfoqué tanto en el diseño visual, sino en que la mecánica funcionara correctamente. Este proyecto me ayudó a comprender mejor el manejo del DOM, los eventos y la estructura básica de un juego interactivo en la web.</p>
+        <a href="/Tarea1.html" target="_blank" >Link a primer version del Memorama</a>
+    </div>
+
+    <div class="MemoramaMejorado" id="MemoramaMejorado">
+        <p>En esta versión mejoré tanto el diseño como la estructura del código. Se optimizó el CSS para que el juego tuviera una apariencia más profesional, con mejores colores, animaciones y distribución de elementos. También se refinó la lógica en JavaScript para que fuera más limpia y organizada, evitando errores y mejorando la experiencia del usuario. Este proyecto representa una evolución clara respecto al primero, demostrando cómo aplicar mejoras progresivas tanto en funcionalidad como en estética.</p>
+        <a href="/Tarea1_Mejorada.html" target="_blank" > Link al memorama con mejor css</a>
+    </div>
+
+    <div class="PaginaYo" id="PaginaYo">
+        <p>Esta página representa un proyecto más completo donde integro múltiples secciones dentro de una sola estructura dinámica. Incluye un sistema de inicio de sesión funcional y diferentes apartados que muestran proyectos, participaciones y desarrollo personal. El enfoque aquí no es solo que funcione, sino que tenga un diseño moderno, coherente y bien estructurado. Es un ejemplo de cómo estoy combinando lógica, diseño y organización para construir algo más sólido y profesional.</p>
+        <a href="http://youtube.com/watch?v=3Ord-67kKX4&list=PLXhy_pn_MC6jGrSNrBaSF8RY2nnBhrp_m" target="_blank" >Link a Pagina de Presentacion</a>
+        
+    </div>
+</div>
+
+   <!-- Pagina Principal Post inicio sesion -->
+<div id="PaginaMorfin" class="PaginaMorfin hidden">
+    <h2>PaginaDeAdministrador el huevon</h2>
+</div>
+
+
+<!-- Primera clase donde guardo todo en mi contenerdotr -->
+<div class="container" id="container">
+     <h1 class="Titulo">Sebastian Morfin</h1>
+     <div class="links">
+        <a href="#IniciarSesion">IniciarSesion</a>
+        <a href="#QuienSoy">QuienSoy</a>
+        <a href="#Participaciones">Participaciones</a>
+        <a href="#Caracteristicas">Caracteristicas</a>
+     </div>
+
+     <section id="IniciarSesion">
+
+        <p class="logo">Avances de la semana 1</p>
+            <div class="PaginaIntro" id="PaginaIntro">
+
+            <!-- Hago otro contnedor para agregar todo lo relacionado con el log-in -->
+            <div class="log-in-container" id="log-in-container">
+
+                <!-- Otra pequeña agrupacion pero solo de dondepedire usuario y contraseña -->
+                <div class="infoUsuario" id="infoUsuario">
+                    <div class="A">
+                        <!-- Texto de Usuario y el input para que lo ingrese -->
+                        <span id="TipodeCuenta" class="TipodeCuenta">Ingresa tu Usuario:</span>
+                        <input type="text" id="Usuario" class="Usuario">
+                    </div>
+                
+                    <div class="A">
+                        <!-- Texto de contraseña y el input para que la escriba -->
+                        <span id="Contra" class="Contra">Ingresa tu Contraseña:</span>
+                        <input type="password" id="password" class="password">
+                    </div>
+                    <div id ="Mensaje-de-error" class ="Mensaje-de-error"> </div>
+                </div>
+                
+                <!-- boton para iniciar sesion -->
+                <button id="BotonIS" class="BotonIS">Iniciar Sesion</button>
+            </div>
+            </section>
+
+
+
+            <!-- Descripcion de la pagina y mamadas para que no se ve a vacia -->
+            <div class="QuienSoycontainer" id="QuienSoycontainer">
+                <section id="QuienSoy">
+                <!-- Clase para la imagen que pondre de mi despues -->
+                <div class="img_mia"></div>
+
+                <h1>QuienSoy</h1>
+                
+                <!-- Descripcion generica hecha por chat para el uqien sopy -->
+                <p>Soy una persona enfocada en el aprendizaje constante, con interés fuerte en la programación y el desarrollo tecnológico. 
+                    Me gusta entender la lógica detrás de las cosas y no solo copiar código, por eso hago preguntas hasta que realmente 
+                    comprendo cómo funciona cada parte, ya sea HTML, CSS o JavaScript. Tengo iniciativa para construir mis propios proyectos, 
+                    como sistemas de login y páginas estructuradas desde cero, y busco que 
+                    todo tenga orden y sentido. Me esfuerzo por mejorar, corregir errores y optimizar lo que hago, mostrando disciplina y 
+                    ganas reales de crecer en el área técnica.</p>
+
+                    <img src="Imagenes_Pagina/imgQuienSoy.jpeg" alt="MiFoto" class="tufoto">
+                </section>
+            </div>
+
+        <!-- Agrego una seccion para las participacione info dejarla simplea-->
+        <section id="Participaciones">
+
+            <!-- class para css -->
+            <div class="Participaciones_container" id="Participaciones_container">
+                <h1>Mis Participaciones</h1>
+
+                <div class="Partimgs">
+                
+                    <!-- Seperaciones para 3 o mas chingaderas para hablar -->
+                    <div class="carta">
+                        <h3>Proyecto Go Kart</h3>
+                        <p>Diseño y ensamble completo de un Go Kart, identificando problemas mecánicos y realizando ajustes estructurales. Incluyó montaje y conexión de sistemas eléctricos.</p>
+                        <button id="Botoninfo1" class="Botoninfo"> IAMGEN1</button>
+                    </div>
+
+                    <div class="carta">
+                        <h3>Casa Inteligente Automatizada</h3>
+                        <p>Desarrollo de un sistema de automatización con sensores de movimiento, luz y riego automático programados con microcontroladores.</p>
+                        <button class="Botoninfo" id="Botoninfo2"> IMAGEN2</button>
+                    </div>
+
+                    <div class="carta">
+                        <h3>Desarrollo Web y Lógica</h3>
+                        <p>Creación de páginas dinámicas con sistema de login, estructura organizada y uso de JavaScript para interacción con el usuario.</p>
+                        <button id="Botoninfo3" class="Botoninfo"> IMAGEN3</button>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cualidaderds -->
+        <section id="Caracteristicas">
+            <div class="CarcteristicasContainer" id="CarcteristicasContainer"> 
+                <h2>Mis Mejores Cualidades</h2>
+                <ul>
+                    <li>Organización y gestión eficiente del tiempo</li>
+                    <li>Disciplina y constancia en proyectos técnicos</li>
+                    <li>Capacidad de resolución de problemas</li>
+                    <li>Trabajo en equipo y liderazgo</li>
+                </ul>
+            </div>
+
+        </section>
+</div>
+   
+
+<div id="imgdisplay" style= "display:none; position:fixed; inset:0; background:rgba(0,0,0,0.9); justify-content:center; align-items:center;">
+    <img id="formaimg" class="formaimg" style="max-width: 90%; max-height: 90%;">
+</div>
+
+ <script src="Paginaweb1.js"></script>
+</body>
+</html>
+
